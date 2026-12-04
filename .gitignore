@@ -1,0 +1,12 @@
+# heavy or generated artifacts (kept on the training server only)
+/data/
+/ckpt/
+/logs/
+/results/*
+!/results/table2.md
+# third-party code: clone it as described in HANDOFF.md
+ext/Kimi-Audio/
+# paper PDF (arXiv 2510.07497)
+*.pdf
+__pycache__/
+*.pyc
